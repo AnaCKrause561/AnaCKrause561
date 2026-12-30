@@ -25,6 +25,7 @@ Sou formada em **Desenvolvimento de Sistemas**. Gosto de transformar uma necessi
 | [Desenvolvimento de Sistemas](https://github.com/AnaCKrause561/Desenvolvimento-de-Sistemas) | HTML, CSS e sistemas em PHP |
 | [Banco de Dados](https://github.com/AnaCKrause561/Banco-de-Dados) | Modelagem e SQL |
 | [Internet das Coisas](https://github.com/AnaCKrause561/Internet-Das-Coisas) | Arduino e uma fábrica de chocolate 🍫 |
+| [Teste de Sistemas](https://github.com/AnaCKrause561/Teste-de-Sistemas) | Testes de código, de API e homologação |
 
 ## 🛠️ Tecnologias
 
