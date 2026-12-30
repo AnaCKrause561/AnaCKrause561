@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Ana Cristina Krause, Desenvolvedora Web, aluna laureada em Desenvolvimento de Sistemas">
+<style>
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.l{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:18px;white-space:pre;animation:in .5s ease both}
+.a{animation:in .8s ease both}
+.c{animation:blink 1s steps(1) infinite}
+.o{animation:float 7s ease-in-out infinite alternate}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes float{to{transform:translate(30px,18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08170d"/><stop offset="1" stop-color="#1f5c33"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#bccc5f" stop-opacity=".35"/><stop offset="1" stop-color="#bccc5f" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="370" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="370" fill="url(#bg)"/>
+<circle class="o" cx="80" cy="30" r="220" fill="url(#g)"/>
+<circle class="o" cx="1130" cy="340" r="240" fill="url(#g)"/>
+<g class="s a">
+<text x="60" y="108" font-size="20" letter-spacing="5" fill="#bccc5f">OLÁ, EU SOU</text>
+<text x="56" y="172" font-size="56" font-weight="700" fill="#fff">Ana Cristina</text>
+<text x="56" y="232" font-size="56" font-weight="700" fill="#bccc5f">Krause</text>
+<text x="60" y="272" font-size="24" fill="#e8f1e4">Desenvolvedora Web</text>
+<rect x="60" y="294" width="190" height="30" rx="18" fill="#bccc5f"/>
+<text x="155" y="314" font-size="14" font-weight="700" text-anchor="middle" fill="#0d2b18">★ Aluna laureada</text>
+</g>
+<rect x="610" y="34" width="540" height="302" rx="14" fill="#06120a" stroke="#2f7334" stroke-width="1.5"/>
+<circle cx="636" cy="60" r="6" fill="#ff5f57"/><circle cx="656" cy="60" r="6" fill="#febc2e"/><circle cx="676" cy="60" r="6" fill="#28c840"/>
+<text class="s" x="880" y="65" font-size="14" text-anchor="middle" fill="#8fb996">ana.php</text>
+<text class="l" style="animation-delay:0.50s" x="640" y="112" xml:space="preserve"><tspan fill="#8fb996">&lt;?php</tspan></text>
+<text class="l" style="animation-delay:0.85s" x="640" y="141" xml:space="preserve"><tspan fill="#bccc5f">$ana</tspan><tspan fill="#e8f1e4"> = [</tspan></text>
+<text class="l" style="animation-delay:1.20s" x="640" y="170" xml:space="preserve"><tspan fill="#9fd3a8">  'formacao'</tspan><tspan fill="#e8f1e4"> =&gt; </tspan><tspan fill="#f2d58a">'Dev. de Sistemas'</tspan><tspan fill="#e8f1e4">,</tspan></text>
+<text class="l" style="animation-delay:1.55s" x="640" y="199" xml:space="preserve"><tspan fill="#9fd3a8">  'stack'</tspan><tspan fill="#e8f1e4">    =&gt; </tspan><tspan fill="#f2d58a">['PHP', 'PostgreSQL',</tspan></text>
+<text class="l" style="animation-delay:1.90s" x="640" y="228" xml:space="preserve"><tspan fill="#f2d58a">                 'HTML', 'CSS']</tspan><tspan fill="#e8f1e4">,</tspan></text>
+<text class="l" style="animation-delay:2.25s" x="640" y="257" xml:space="preserve"><tspan fill="#9fd3a8">  'projeto'</tspan><tspan fill="#e8f1e4">  =&gt; </tspan><tspan fill="#f2d58a">'Farms Check'</tspan><tspan fill="#e8f1e4">,</tspan></text>
+<text class="l" style="animation-delay:2.60s" x="640" y="286" xml:space="preserve"><tspan fill="#e8f1e4">];</tspan></text>
+<rect class="c" x="666" y="301" width="10" height="20" fill="#bccc5f"/>
+</g>
+</svg>

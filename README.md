@@ -1,16 +1,41 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AnaCKrause561/AnaCKrause561** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="banner.svg" width="100%" alt="Ana Cristina Krause, Desenvolvedora Web, aluna laureada em Desenvolvimento de Sistemas" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 Sobre mim
+
+Sou formada em **Desenvolvimento de Sistemas**. Gosto de transformar uma necessidade real em um sistema que funciona, como fiz no Farms Check.
+
+## 🌱 Projeto em destaque: Farms Check
+
+> Sistema web de auditorias para o agronegócio.
+
+| 📋 Auditoria guiada | ✅ Checklists | 📄 Relatórios |
+|:---:|:---:|:---:|
+| Passo a passo em 7 etapas | Perguntas reutilizáveis | PDF ao final da auditoria |
+
+**Feito com:** PHP, HTML, CSS e um pouco de JavaScript. O código é privado.
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+</div>
+
+## 🚀 Minha trilha
+
+```mermaid
+flowchart LR
+    A([HTML]) --> B([CSS]) --> C([PHP]) --> D([PostgreSQL]) --> E([🌱 Farms Check])
+    style E fill:#2f7334,stroke:#bccc5f,color:#fff
+```
+
+## 🎯 Agora
+
+- Aberta a oportunidades em desenvolvimento
+- Evoluindo em JavaScript
+- Criando novos projetos para este portfólio
