@@ -18,6 +18,14 @@ Sou formada em **Desenvolvimento de Sistemas**. Gosto de transformar uma necessi
 
 **Feito com:** PHP, HTML, CSS e um pouco de JavaScript. O código é privado.
 
+## 📚 Meus estudos
+
+| Repositório | O que você encontra |
+|---|---|
+| [Desenvolvimento de Sistemas](https://github.com/AnaCKrause561/Desenvolvimento-de-Sistemas) | HTML, CSS e sistemas em PHP |
+| [Banco de Dados](https://github.com/AnaCKrause561/Banco-de-Dados) | Modelagem e SQL |
+| [Internet das Coisas](https://github.com/AnaCKrause561/Internet-Das-Coisas) | Arduino e uma fábrica de chocolate 🍫 |
+
 ## 🛠️ Tecnologias
 
 <div align="center">
